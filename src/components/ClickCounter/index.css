@@ -1,0 +1,20 @@
+/* Write your CSS here */
+.container {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.count {
+  color: #c20a72;
+}
+.btn-blue {
+  background-color: #007bff;
+  color: #ffffff;
+  border-radius: 5px;
+  height: 36px;
+  width: 138px;
+  border: 0px;
+}
